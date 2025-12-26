@@ -1,0 +1,8 @@
+{
+  "label": "API Reference",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "description": "Parallax AI API 엔드포인트 레퍼런스"
+  }
+}

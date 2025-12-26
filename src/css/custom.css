@@ -1,0 +1,250 @@
+/**
+ * Parallax AI API Documentation
+ * Custom styling for Docusaurus
+ */
+
+/* Primary color palette - Modern AI Purple/Blue theme */
+:root {
+  --ifm-color-primary: #6366f1;
+  --ifm-color-primary-dark: #4f46e5;
+  --ifm-color-primary-darker: #4338ca;
+  --ifm-color-primary-darkest: #3730a3;
+  --ifm-color-primary-light: #818cf8;
+  --ifm-color-primary-lighter: #a5b4fc;
+  --ifm-color-primary-lightest: #c7d2fe;
+
+  --ifm-code-font-size: 95%;
+  --ifm-font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --ifm-heading-font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --ifm-font-weight-bold: 600;
+
+  --docusaurus-highlighted-code-line-bg: rgba(99, 102, 241, 0.1);
+
+  /* Custom variables */
+  --parallax-gradient: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #a855f7 100%);
+  --parallax-bg-subtle: #f8fafc;
+  --parallax-border-color: #e2e8f0;
+}
+
+/* Dark mode palette */
+[data-theme='dark'] {
+  --ifm-color-primary: #818cf8;
+  --ifm-color-primary-dark: #6366f1;
+  --ifm-color-primary-darker: #4f46e5;
+  --ifm-color-primary-darkest: #4338ca;
+  --ifm-color-primary-light: #a5b4fc;
+  --ifm-color-primary-lighter: #c7d2fe;
+  --ifm-color-primary-lightest: #e0e7ff;
+
+  --docusaurus-highlighted-code-line-bg: rgba(129, 140, 248, 0.2);
+
+  --parallax-bg-subtle: #1e1e2e;
+  --parallax-border-color: #313244;
+}
+
+/* Navbar styling */
+.navbar {
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.navbar__title {
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.navbar__brand:hover {
+  color: var(--ifm-color-primary);
+}
+
+/* Hero section (if used) */
+.hero {
+  background: var(--parallax-gradient);
+}
+
+.hero__title {
+  font-weight: 700;
+}
+
+/* Sidebar styling */
+.menu__link {
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.menu__link:hover {
+  background-color: var(--ifm-color-primary-lightest);
+}
+
+[data-theme='dark'] .menu__link:hover {
+  background-color: rgba(129, 140, 248, 0.1);
+}
+
+.menu__link--active {
+  background-color: rgba(99, 102, 241, 0.1) !important;
+  border-left: 3px solid var(--ifm-color-primary);
+}
+
+/* Code blocks */
+.prism-code {
+  border-radius: 12px;
+}
+
+code {
+  border-radius: 4px;
+  padding: 2px 6px;
+  background-color: rgba(99, 102, 241, 0.1);
+  color: var(--ifm-color-primary-dark);
+}
+
+[data-theme='dark'] code {
+  background-color: rgba(129, 140, 248, 0.15);
+  color: var(--ifm-color-primary-light);
+}
+
+/* Tables */
+table {
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--parallax-border-color);
+}
+
+table thead {
+  background-color: var(--parallax-bg-subtle);
+}
+
+table th {
+  font-weight: 600;
+}
+
+table tr:hover {
+  background-color: var(--parallax-bg-subtle);
+}
+
+/* Admonitions / Callouts */
+.alert {
+  border-radius: 12px;
+  border-left-width: 4px;
+}
+
+.alert--info {
+  --ifm-alert-background-color: rgba(99, 102, 241, 0.1);
+  --ifm-alert-border-color: var(--ifm-color-primary);
+}
+
+.alert--warning {
+  border-radius: 12px;
+}
+
+.alert--tip {
+  border-radius: 12px;
+}
+
+/* Buttons */
+.button--primary {
+  background: var(--parallax-gradient);
+  border: none;
+  transition: all 0.2s ease;
+}
+
+.button--primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4);
+}
+
+/* Footer */
+.footer {
+  background-color: var(--parallax-bg-subtle);
+}
+
+[data-theme='dark'] .footer {
+  background-color: #11111b;
+}
+
+/* Search */
+.DocSearch-Button {
+  border-radius: 8px !important;
+}
+
+/* TOC (Table of Contents) */
+.table-of-contents__link {
+  transition: color 0.2s ease;
+}
+
+.table-of-contents__link--active {
+  font-weight: 600;
+}
+
+/* Markdown content */
+.markdown h1 {
+  font-weight: 700;
+}
+
+.markdown h2 {
+  font-weight: 600;
+  border-bottom: 1px solid var(--parallax-border-color);
+  padding-bottom: 0.5rem;
+  margin-top: 2rem;
+}
+
+.markdown h3 {
+  font-weight: 600;
+  margin-top: 1.5rem;
+}
+
+/* API endpoint styling */
+.markdown pre code {
+  font-size: 0.9rem;
+}
+
+/* Response/Request blocks */
+.language-json,
+.language-bash {
+  position: relative;
+}
+
+/* Badge for HTTP methods */
+.markdown h3 code {
+  font-size: 0.85rem;
+  padding: 4px 8px;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ifm-color-primary-lighter);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ifm-color-primary);
+}
+
+/* Animation for links */
+a {
+  transition: color 0.2s ease;
+}
+
+/* Card-like docs in category pages */
+.theme-doc-sidebar-item-category > .menu__list-item-collapsible > .menu__link {
+  font-weight: 600;
+}
+
+/* Mobile responsive improvements */
+@media (max-width: 996px) {
+  .navbar__title {
+    font-size: 1.1rem;
+  }
+}
